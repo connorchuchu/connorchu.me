@@ -23,7 +23,7 @@ export const hero = {
     src: "/cc-photo.jpg",
   },
   links: [
-    { label: "email", href: "mailto:connorchu789@gmail.com" },
+    { label: "email", href: "mailto:connorchu.info@gmail.com" },
     { label: "linkedin", href: "https://www.linkedin.com/in/connor-chu" },
     { label: "resume", href: "/resume.pdf" },
   ],
@@ -43,11 +43,11 @@ export const projectsIntro =
 export const status = [
   {
     label: "currently",
-    text: "studying at UCLA, information security intern at Wescom Credit Union",
+    text: "studying at UCLA, looking for work!",
   },
   {
     label: "previously",
-    text: "data science intern at Burst Creatine and AfterQuery (YC W25)",
+    text: "information security intern at Wescom, data science intern at Burst Creatine",
   },
   {
     label: "on the side",
@@ -345,7 +345,7 @@ export const uclaExperience = [
 export const misc = []
 
 export const socials = [
-  { label: "email", href: "mailto:connorchu789@gmail.com" },
+  { label: "email", href: "mailto:connorchu.info@gmail.com" },
   { label: "linkedin", href: "https://www.linkedin.com/in/connor-chu" },
 ]
 
